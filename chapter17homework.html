@@ -1,73 +1,120 @@
-
 <!DOCTYPE html>
+<!-- This is the file chapter17.html -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1">
     <meta name="description"
-          content="Explore technology, careers, and innovation.">
+          content="Explore technology fields, career paths, and how to deploy your own website with GitHub Pages.">
+    <meta name="author" content="CIS 375 Web Design">
     <meta name="theme-color" content="#1b2a41">
-    <title>Buffalo State Technology Showcase</title>
-    <link rel="stylesheet" href="chapter17homework.css">
+    <title>Buffalo State Technology Showcase | Explore. Create. Innovate.</title>
+    <link rel="stylesheet" href="chapter17.css">
 </head>
 <body>
     <a class="skip" href="#main">Skip to main content</a>
+
     <header id="home">
         <h1>Buffalo State Technology Showcase</h1>
         <p>Explore. Create. Innovate.</p>
     </header>
+
     <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#technology">Technology</a>
         <a href="#careers">Careers</a>
+        <a href="#deploy">Deploy</a>
         <a href="#resources">Resources</a>
     </nav>
+
     <main id="main">
         <section class="hero">
             <h2>Discover the Future of Technology</h2>
             <p>Technology connects people, ideas,
-               education, and innovation across disciplines.</p>
+               education, and innovation across disciplines.
+               Find a field you love and start building today.</p>
         </section>
-        <section id="technology" class="cards">
-            <article class="card">
-                <h3>Web Development</h3>
-                <p>Create responsive and accessible
-                   websites using HTML and CSS.</p>
-            </article>
-            <article class="card">
-                <h3>Cybersecurity</h3>
-                <p>Protect information, systems,
-                   and computer networks.</p>
-            </article>
-            <article class="card">
-                <h3>Data Analytics</h3>
-                <p>Transform data into meaningful
-                   insights and business decisions.</p>
-            </article>
+
+        <section id="technology" aria-labelledby="tech-heading">
+            <h2 id="tech-heading">Explore Technology Fields</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Web Development</h3>
+                    <p>Create responsive and accessible
+                       websites using HTML and CSS.</p>
+                </article>
+                <article class="card">
+                    <h3>Cybersecurity</h3>
+                    <p>Protect information, systems,
+                       and computer networks.</p>
+                </article>
+                <article class="card">
+                    <h3>Data Analytics</h3>
+                    <p>Transform data into meaningful
+                       insights and business decisions.</p>
+                </article>
+                <article class="card">
+                    <h3>Cloud Computing</h3>
+                    <p>Host applications and store data on
+                       scalable online infrastructure.</p>
+                </article>
+                <article class="card">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Build systems that learn from data and
+                       help solve complex problems.</p>
+                </article>
+                <article class="card">
+                    <h3>Networking</h3>
+                    <p>Design and manage the connections
+                       that keep the internet running.</p>
+                </article>
+            </div>
         </section>
+
         <section id="careers">
             <h2>Technology Career Opportunities</h2>
-            <ul>
-                <li>Web Developer</li>
-                <li>Cybersecurity Analyst</li>
-                <li>Database Administrator</li>
-                <li>Systems Analyst</li>
-                <li>Data Scientist</li>
+            <ul class="careers">
+                <li><strong>Web Developer</strong> &ndash; builds and maintains websites.</li>
+                <li><strong>Cybersecurity Analyst</strong> &ndash; monitors and defends systems from threats.</li>
+                <li><strong>Database Administrator</strong> &ndash; organizes and secures data.</li>
+                <li><strong>Systems Analyst</strong> &ndash; improves how businesses use technology.</li>
+                <li><strong>Data Scientist</strong> &ndash; finds patterns and predictions in data.</li>
+                <li><strong>Cloud Engineer</strong> &ndash; designs and runs cloud-based services.</li>
             </ul>
         </section>
+
+        <section id="deploy">
+            <h2>Deploy Your Website in 5 Steps</h2>
+            <ol class="steps">
+                <li>Build and test your site locally, with <code>index.html</code> as the homepage.</li>
+                <li>Create a new repository on GitHub.</li>
+                <li>Commit your files and push them to the repository.</li>
+                <li>Turn on GitHub Pages in the repository&rsquo;s <em>Settings</em>.</li>
+                <li>Visit your live URL and test every page and link.</li>
+            </ol>
+        </section>
+
         <section id="resources" class="resources">
             <h2>Ready to Launch Your Website?</h2>
-            <p>Publish your website using GitHub Pages!</p>
-            <a class="button" href="https://pages.github.com/">
+            <p>Publish your website for free using GitHub Pages!</p>
+            <a class="button" href="https://pages.github.com/"
+               target="_blank" rel="noopener noreferrer">
                 Explore GitHub Pages
+            </a>
+            <a class="button button-outline" href="https://docs.github.com/en/get-started"
+               target="_blank" rel="noopener noreferrer">
+                GitHub Docs
             </a>
         </section>
     </main>
+
     <footer>
         <p>&copy; 2026 CIS 375 Web Design | Chapter 17</p>
+        <p>Buffalo State University &middot; Buffalo, New York</p>
         <a href="#home">Back to Top</a>
     </footer>
 </body>
 </html>
+
  
